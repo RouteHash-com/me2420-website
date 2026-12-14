@@ -12,7 +12,7 @@ The support form opens the visitor’s email app to info@me2420.com. It does not
 
 Two public paths keep their original spelling so old links still open: `/fetured-lot-story` and `/expore-lot-story-list`.
 
-The home page Apple button opens the TestFlight link used on the previous home page. The download pages open the public App Store listing.
+Apple buttons open the public App Store listing for Cropsify Connect. `/meetlps` redirects to the home page.
 
 Local check:
 
