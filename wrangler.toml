@@ -1,0 +1,5 @@
+name = "me2420-website"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-05"
+
+# Pages rejects a send_email binding. Putting one here fails the production deploy.
