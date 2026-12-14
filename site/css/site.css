@@ -126,3 +126,31 @@ address { font-style: normal; }
   .hero { padding-bottom: 2.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+select {
+  font: inherit;
+  padding: .6rem .7rem;
+  border: 1px solid #cfc6b6;
+  border-radius: 8px;
+  width: 100%;
+  background: #fff;
+  color: var(--ink);
+}
+.sent {
+  background: #e7f2eb;
+  border-radius: 8px;
+  padding: .7rem .8rem;
+}
+.error {
+  background: #fde8e4;
+  border: 1px solid #e7b2a8;
+  border-radius: 8px;
+  padding: .7rem .8rem;
+}
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

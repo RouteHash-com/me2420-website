@@ -28,8 +28,8 @@
 <a href="/lots">Production list</a>
 <a href="/#Support">Support</a></nav>
       <div class="stores">
-        <a class="btn small" href="https://testflight.apple.com/join/btHlSJO3">Apple iOS (TestFlight)</a>
-        <a class="btn small alt" href="https://play.google.com/store/apps/details?id=com.cropsify.app">Android</a>
+        <a class="btn small" href="https://testflight.apple.com/join/btHlSJO3" target="_blank" rel="noopener noreferrer">Apple iOS (TestFlight)</a>
+        <a class="btn small alt" href="https://play.google.com/store/apps/details?id=com.cropsify.app" target="_blank" rel="noopener noreferrer">Android</a>
       </div>
       <details class="menu">
         <summary>Menu</summary>
@@ -38,18 +38,18 @@
 <a href="/download">Download</a>
 <a href="/lots">Production list</a>
 <a href="/#Support">Support</a>
-          <a href="https://testflight.apple.com/join/btHlSJO3">Apple iOS (TestFlight)</a>
-          <a href="https://play.google.com/store/apps/details?id=com.cropsify.app">Android</a>
+          <a href="https://testflight.apple.com/join/btHlSJO3" target="_blank" rel="noopener noreferrer">Apple iOS (TestFlight)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.cropsify.app" target="_blank" rel="noopener noreferrer">Android</a>
           <a href="/download-the-app">Download the app</a>
           <a href="/lots">Connect with producers</a>
-          <a href="https://www.cropsconnect.com/">Producers and retailers</a>
+          <a href="https://www.cropsconnect.com/" target="_blank" rel="noopener noreferrer">Producers and retailers</a>
         </div>
       </details>
     </div>
     <nav class="subnav" aria-label="More">
       <a href="/download-the-app">Download the app</a>
       <a href="/lots">Connect with producers</a>
-      <a href="https://www.cropsconnect.com/">Producers and retailers</a>
+      <a href="https://www.cropsconnect.com/" target="_blank" rel="noopener noreferrer">Producers and retailers</a>
     </nav>
   </div>
 </header>
@@ -97,8 +97,8 @@
   <div class="wrap prose">
     <h2>Consumers, download</h2>
     <p>Download the me2420 app now.</p>
-    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.cropsify.app">Android</a> <a class="btn alt" href="https://testflight.apple.com/join/btHlSJO3">Apple iOS (TestFlight)</a></p>
-    <p><a href="https://cropsify.com">I am a licensed cannabis company</a></p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.cropsify.app" target="_blank" rel="noopener noreferrer">Android</a> <a class="btn alt" href="https://testflight.apple.com/join/btHlSJO3" target="_blank" rel="noopener noreferrer">Apple iOS (TestFlight)</a></p>
+    <p><a href="https://cropsify.com" target="_blank" rel="noopener noreferrer">I am a licensed cannabis company</a></p>
   </div>
 </section>
 <section class="section" id="Support">
@@ -106,20 +106,38 @@
     <div>
       <h2>Get support</h2>
       <p>Feel free to get in touch for any questions, or just to say hello.</p>
-      <p>Request help to delete your account if you have trouble on your own.</p>
+      <p>Request help to delete your account if you have trouble on your own. Choose the closest starting point.</p>
       <address>
         <strong>me2420 support</strong><br>
         Administrator<br>
-        <a href="mailto:info@me2420.com">info@me2420.com</a><br>
         950 Orillia St.<br>
         Victoria, BC, Canada V9A 1Y5
       </address>
     </div>
-    <form data-mailto="info@me2420.com" data-subject="me2420 support" action="mailto:info@me2420.com" method="post" enctype="text/plain">
-      <div class="field"><label for="m-email">Email</label><input id="m-email" name="Email" type="email" required autocomplete="email"></div>
-      <div class="field"><label for="m-msg">Message</label><textarea id="m-msg" name="Message" required></textarea></div>
+    <form data-demo action="/api/demo" method="post">
+      <div class="field"><label for="company">Company</label><input id="company" name="company" required maxlength="120" autocomplete="organization"></div>
+      <div class="field"><label for="name">Your name</label><input id="name" name="name" required maxlength="80" autocomplete="name"></div>
+      <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+      <div class="field"><label for="phone">Phone <span class="muted">(optional)</span></label><input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+      <div class="field"><label for="need">Where should we start?</label>
+        <select id="need" name="need" required>
+            <option value="">Choose one</option>
+            <option>Cultivation and compliance</option>
+            <option>Processing, packaging, and stamps</option>
+            <option>Sales: medical, wholesale, or farm-gate</option>
+            <option>Floor Signal on the floor</option>
+            <option>Crop AI</option>
+            <option>The whole seed-to-sale path</option>
+            <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="company_url">Leave this blank</label>
+        <input id="company_url" name="company_url" type="text" tabindex="-1" autocomplete="off">
+      </div>
       <button class="btn" type="submit">Send</button>
-      <p class="form-note" data-form-note hidden>Thank you for contacting us. Your email app should open with this message. If it does not, write to <a href="mailto:info@me2420.com">info@me2420.com</a>.</p>
+      <p class="sent" data-sent hidden>Request received.</p>
+      <p class="error" data-error hidden>We could not send that.</p>
     </form>
   </div>
 </section>
@@ -139,9 +157,8 @@
     </div>
     <div>
       <p><a href="/#Support">Support</a></p>
-      <p><a href="mailto:info@me2420.com">info@me2420.com</a></p>
-      <p><a href="https://www.cropsconnect.com/">Cropsify Connect</a></p>
-      <p><a href="https://cropsify.com">cropsify.com</a></p>
+            <p><a href="https://www.cropsconnect.com/" target="_blank" rel="noopener noreferrer">Cropsify Connect</a></p>
+      <p><a href="https://cropsify.com" target="_blank" rel="noopener noreferrer">cropsify.com</a></p>
     </div>
     <address>
       Administrator<br>
@@ -151,6 +168,6 @@
     </address>
   </div>
 </footer>
-<script src="/js/site.js"></script>
+<script src="/js/demo.js"></script>
 </body>
 </html>

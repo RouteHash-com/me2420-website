@@ -2,4 +2,11 @@ name = "me2420-website"
 pages_build_output_dir = "site"
 compatibility_date = "2026-11-05"
 
-# Pages rejects a send_email binding. Putting one here fails the production deploy.
+# Pages rejects a send_email binding. Do not add one.
+# Do not put CLOUDFLARE_EMAIL_TOKEN or CROPSUPPORT_LEADS_TOKEN in this file.
+# Those are Pages runtime secrets. A wrangler pages deploy replaces dashboard-only variables.
+
+[vars]
+CLOUDFLARE_ACCOUNT_ID = "fd0319027d32e727cab1f35506d1d547"
+MAIL_FROM = "welcome@cropsify.com"
+CROPSUPPORT_LEADS_URL = "https://cropsupport.cropsify.workers.dev/leads/ingest"
